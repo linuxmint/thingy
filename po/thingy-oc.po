@@ -8,14 +8,14 @@ msgstr ""
 "Project-Id-Version: linuxmint\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
 "POT-Creation-Date: 2021-11-22 15:47+0000\n"
-"PO-Revision-Date: 2021-11-26 13:11+0000\n"
+"PO-Revision-Date: 2026-12-03 09:36+0000\n"
 "Last-Translator: Quentin PAGÈS <Unknown>\n"
 "Language-Team: Occitan (post 1500) <oc@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2026-11-24 12:01+0000\n"
-"X-Generator: Launchpad (build 012091084314157d19ae714f55ef4c582ff0feb5)\n"
+"X-Launchpad-Export-Date: 2026-12-14 12:49+0000\n"
+"X-Generator: Launchpad (build f0ec40ff678377d166ab3b4f3cbe1631738a6d91)\n"
 
 #: usr/lib/thingy/thingy.py:78 usr/lib/thingy/thingy.py:144
 #: generate_desktop_files:25 usr/share/thingy/thingy.ui.h:1
@@ -28,7 +28,7 @@ msgstr "A prepaus"
 
 #: usr/lib/thingy/thingy.py:91
 msgid "Quit"
-msgstr "Sortir"
+msgstr "Quitar"
 
 #: usr/lib/thingy/thingy.py:284
 msgid "Open"
@@ -48,7 +48,7 @@ msgstr "Apondre als favorits"
 
 #: usr/lib/thingy/thingy.py:299
 msgid "Move to trash"
-msgstr "Metre dins l'escobilhièr"
+msgstr "Metre a l’escobilhièr"
 
 #: generate_desktop_files:25 usr/share/thingy/thingy.ui.h:2
 msgid "Recent and favorite documents"
@@ -61,4 +61,4 @@ msgstr "Cap de document pas trobat"
 #: usr/share/thingy/thingy.ui.h:4
 msgid "You can add documents by opening them or by marking them as favorites"
 msgstr ""
-"Podètz apondre de document en lo dobrissent o en los marcant coma favorits"
+"Podètz apondre de documents en los dobrissent o en los marcant coma favorits"
